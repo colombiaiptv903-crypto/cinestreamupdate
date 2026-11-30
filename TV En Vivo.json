@@ -22,10 +22,10 @@ http://190.60.47.180:8000/play/a0gc/index.m3u8
 http://181.78.82.130:8000/play/a0dn/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/CanalRCN2023.png",Canal RCN
 #EXTVLCOPT:network-caching=1000
-http://190.60.39.219:8000/play/a09e/index.m3u8
+http://181.78.8.199:8000/play/a0jy/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/CanalRCN2023.png",Canal RCN
 #EXTVLCOPT:network-caching=1000
-http://190.60.47.180:8000/play/a0gb/index.m3u8
+http://181.78.8.199:8000/play/a0az/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/CanalRCN2023.png",Canal RCN
 #EXTVLCOPT:network-caching=1000
 http://wispcinema.sytes.net:25461/obedchile/18112022/1477.m3u8
@@ -39,7 +39,7 @@ http://190.60.39.221:8000/play/a07v/index.m3u8
 http://190.60.47.180:8000/play/a0g9/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png" ,Canal Caracol
 #EXTVLCOPT:network-caching=1000
-http://wispcinema.sytes.net:25461/obedchile/18112022/1476.m3u8
+http://181.79.87.130:8000/play/a07t/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png" ,Canal Caracol
 #EXTVLCOPT:network-caching=1000
 http://190.60.39.219:8000/play/a09d/index.m3u8
@@ -48,6 +48,9 @@ http://190.60.39.221:8000/play/a09d/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/CaracolHD2-2023.png" group-title="Nacionales",CARACOL HD2
 #EXTVLCOPT:network-caching=1000
 http://190.60.39.219:8000/play/a08v/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/CaracolHD2-2023.png" group-title="Nacionales",CARACOL HD2
+#EXTVLCOPT:network-caching=1000
+http://181.78.8.199:8000/play/a0hw/index.m3u8
 #EXTINF:0 group-title="Nacionales" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Caracol_HD_Internacional.png",Caracol Internacional
 #EXTVLCOPT:network-caching=1000
 http://167.249.23.102:8000/play/a0ax/index.m3u8
@@ -172,9 +175,6 @@ http://181.119.215.61:8000/play/a061/index.m3u8
 #EXTINF:0 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/TVC-Deportes_2016.png",Deportes TVC - HON
 #EXTVLCOPT:network-caching=1000
 http://181.78.106.127:5000/play/a0pt/index.m3u8
-#EXTINF:0 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/DSports_logo_2022.svg/500px-DSports_logo_2022.svg.png",DSport HD
-#EXTVLCOPT:network-caching=1000
-http://201.240.104.137:8000/play/a0c8/index.m3u8
 #EXTINF:0 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/DSports_logo_2022.svg/500px-DSports_logo_2022.svg.png",DSport HD
 #EXTVLCOPT:network-caching=1000
 http://38.190.100.202:8000/play/a05n/index.m3u8
@@ -503,6 +503,9 @@ http://181.78.21.38:8000/play/a07l/index.m3u8
 #EXTINF:11 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Win_Sports_nuevo_logo.svg/500px-Win_Sports_nuevo_logo.svg.png" group-title="Deportes",Win Sport
 #EXTVLCOPT:network-caching=1000
 http://190.60.47.180:8000/play/a0gm/index.m3u8
+#EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/500px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="Deportes",WIN Sport +
+#EXTVLCOPT:network-caching=1000
+http://181.79.87.130:8000/play/a0eu/index.m3u8
 #EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Win%2B_F%C3%BAtbol_logo.svg/500px-Win%2B_F%C3%BAtbol_logo.svg.png" group-title="Deportes",WIN Sport +
 #EXTVLCOPT:network-caching=1000
 http://181.78.73.153:8000/play/a0eu/index.m3u8
