@@ -442,6 +442,18 @@ https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
 #EXTINF:0 group-title="Deportes", Pluto TV E-Sports
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:0 group-title="Deportes", Bicolor Premium
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_1080p/chunks.m3u8
+#EXTINF:0 group-title="Deportes", Bicolor Premium 2
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:0 group-title="Deportes", Bicolor Premium 3
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:0 group-title="Deportes", Bicolor Free
+#EXTVLCOPT:network-caching=1000
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:0 group-title="Deportes", Pluto TV Fútbol
 #EXTVLCOPT:network-caching=1000
 https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
