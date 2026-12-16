@@ -672,6 +672,9 @@ http://181.78.8.199:8000/play/a09n/index.m3u8
 #EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/Adult_Swim_2003_logo.svg",Adult Swim
 #EXTVLCOPT:network-caching=1000
 http://152.231.29.139:8000/play/a0ho/index.m3u8
+#EXTINF:0 group-title="Entretenimiento" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAep_MOAdHpvcZplVAggrGBur0BCij5Z0mzxS8temAw&s=10",Animash
+#EXTVLCOPT:network-caching=1000
+http://181.78.121.15:8000/play/a00h/index.m3u8
 #EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/AMC_logo_2016.svg",AMC HD
 http://152.231.29.178:8000/play/a037/index.m3u8
 #EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/AMC_logo_2016.svg", AMC
