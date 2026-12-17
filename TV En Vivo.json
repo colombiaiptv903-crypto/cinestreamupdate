@@ -1096,6 +1096,9 @@ http://181.119.215.61:8000/play/a08a/index.m3u8
 #EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",FOX
 #EXTVLCOPT:network-caching=1000
 http://181.78.106.127:5000/play/a00b/index.m3u8
+#EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Fuego_tv.png",Fuego TV
+#EXTVLCOPT:network-caching=1000
+http://181.78.43.57:8000/play/a019
 #EXTINF:0 group-title="Entretenimiento" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/FreeTv_Egypt_Logo.png", FreeTV Live
 #EXTVLCOPT:network-caching=1000
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16511&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_latam&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
